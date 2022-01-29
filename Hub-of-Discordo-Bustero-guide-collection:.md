@@ -1,4 +1,4 @@
-Click to navigate at article
+**Click to navigate at article**
 
 ### [Developer mode guide](https://github.com/P2LOVE/discordo-bustero/wiki/Developer-mode-guide)
 - [How to enable](https://github.com/P2LOVE/discordo-bustero/wiki/Developer-mode-guide#how-to-enable)
